@@ -4,12 +4,12 @@
   "items": [
     {
       "title": "精品推荐",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/gntv.m3u8",
+      "urlString": "https://raw.githubusercontent.com/wnhhh/iptv-list/main/iptv.m3u",
       "isAllow": true
     },
     {
       "title": "电视大全",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/output.m3u8",
+      "urlString": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
       "isAllow": true
     },
     {
@@ -21,13 +21,13 @@
       "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/global.m3u8"
     },
     {
-      "title": "ipv6",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/ipv6.m3u8",
+      "title": "精品电视",
+      "urlString": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
       "isAllow": true
     },
     {
       "title": "电视大全",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/migu.m3u8",
+      "urlString": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u",
       "isAllow": true
     },
     {
@@ -35,8 +35,8 @@
       "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/国际.m3u8"
     },
     {
-      "title": "音乐之声",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/radio.m3u8"
+      "title": "精选电视",
+      "urlString": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u"
     },
     {
       "title": "18禁",
@@ -49,14 +49,14 @@
       "isAllow": false
     },
     {
-      "title": "ipv4",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/ipv4.m3u8",
+      "title": "中国电视",
+      "urlString": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
       "isAllow": true
     },
     {
       "title": "电视频道",
       "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/china.m3u8",
-      "isAllow": false
+      "isAllow": true
     }
   ]
 }
