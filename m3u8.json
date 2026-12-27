@@ -14,12 +14,12 @@
     },
     {
       "title": "电视大全2",
-      "urlString": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u",
+      "urlString": "https://github.com/JuniorZhao/RemoteConfig/raw/refs/heads/main/iptv.m3u8",
       "isAllow": true
     },
     {
-      "title": "广播大全",
-      "urlString": "https://raw.githubusercontent.com/JuniorZhao/RemoteConfig/refs/heads/main/fmm.m3u8"
+      "title": "电视大全3",
+      "urlString": "https://github.com/JuniorZhao/RemoteConfig/raw/refs/heads/main/china.m3u8"
     },
     {
       "title": "全球",
@@ -36,7 +36,7 @@
     },
     {
       "title": "精选电视",
-      "urlString": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u"
+      "urlString": "https://github.com/JuniorZhao/RemoteConfig/raw/refs/heads/main/fmm.m3u8"
     },
     {
       "title": "18禁",
